@@ -20,6 +20,7 @@ Voor het bouwen van dit component wilde ik ook met dynamische data/attributen we
 ></SearchBar>
 ```
 
+Voor de volgende keer ga ik de Input velden in een form ook in een aparte component zetten. Zodat ik nog meer op de web-standaarden kan blijven, in plaats van elke keer weer heel veel attributen moet definiëren. Dit is namelijk ook extra werk.
 
 ### SearchBar component 
 
