@@ -55,7 +55,8 @@ onMount(() => {
             searchButton.setAttribute('hidden', 'true');
             console.log(searchButton);
         }
-    });```
+    });
+```
 
 ### Spelen met CSS
 
