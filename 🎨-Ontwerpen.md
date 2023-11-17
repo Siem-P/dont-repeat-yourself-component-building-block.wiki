@@ -17,11 +17,11 @@ Voor de HTML heb ik niet zo veel in gebruik. Ik heb wel gelet op het gebruik van
 
 Tijdens het ontwerpen heb ik een schets gemaakt van de breakdown. Hierbij heb ik een gebruik gemaakt van de volgende Elementen:
 
-* <form>
-* <label>
-* <input> + Attribuut Placeholder
-* <button>
-* <svg>
+* `<form>`
+* `<label>`
+* `<input>` + Attribuut Placeholder
+* `<button>`
+* `<svg>`
 
 **CSS**
 
