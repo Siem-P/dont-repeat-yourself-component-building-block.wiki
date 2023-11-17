@@ -60,7 +60,7 @@ onMount(() => {
 
 ### Spelen met CSS
 
-Tijdens het zoeken naar enhancements voor de zoekbalk heb ik geprobeerd om met de CSS Selectors iets leuks te doen:
+Tijdens het zoeken naar enhancements voor de zoekbalk heb ik geprobeerd om met de CSS Selectors iets leuks te doen. Ik wilde proberen om een soort if-statement te maken middels deze selectoren. Maar ik denk dat ik net iets te complex aan het denk was. Hoewel ik het er wel in heb laten staan om te testen, heb ik wel weer wat nieuws geleerd hier over.
 
 * ::not 
 * :placeholder-shown
